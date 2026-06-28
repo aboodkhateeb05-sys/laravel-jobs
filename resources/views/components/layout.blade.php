@@ -30,7 +30,7 @@
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-4">
                         <x-nav  aria-current="page" href="/" :active="request()->is('/')">Dashboard</x-nav>
-                        <x-nav :active= "request()->is('about')" aria-current="page" href="about">About</x-nav>
+                        <x-nav :active="request()->is('about')" aria-current="page" href="about">About</x-nav>
                         <x-nav :active="request()->is('contact')" aria-current="page" href="contact">Contact Us</x-nav>
                     </div>
                 </div>
