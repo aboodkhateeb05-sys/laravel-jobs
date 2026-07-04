@@ -32,6 +32,7 @@
                         <x-nav  aria-current="page" href="/" :active="request()->is('/')">Dashboard</x-nav>
                         <x-nav :active="request()->is('about')" aria-current="page" href="about">About</x-nav>
                         <x-nav :active="request()->is('contact')" aria-current="page" href="contact">Contact Us</x-nav>
+                        <x-nav :active="request()->is('blog')" aria-current="page" href="/blog">blog</x-nav>
                     </div>
                 </div>
                 </div>
