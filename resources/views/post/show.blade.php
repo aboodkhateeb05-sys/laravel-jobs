@@ -1,5 +1,4 @@
-<x-layout title="show">
-    {{-- @dd($post) --}}
+<x-layout title="show post">
     @if (session('success'))
         <div class="bg-green-50 px-3 py-2">{{  session('success')}}</div>
     @endif
@@ -21,12 +20,6 @@
             </form>
         </div>
         @endforeach
-        {{-- <div class="mt-6 flex items-center justify-end gap-x-6">
-            <a href="/comments/create" class="rounded-md bg-indigo-500 px-3 py-2 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
-                Leave your comment
-            </a>
-        </div> --}}
-
 
         <form method="POST" action="/comments">
         @csrf
