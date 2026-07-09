@@ -18,6 +18,7 @@ class AuthController extends Controller
         $user->email = $request->input('email');
         $user->password = $request->input('password');
         $user->name = $request->input('name');
+        $user->user_id = auth()->id;
 
         $user->save();
 
